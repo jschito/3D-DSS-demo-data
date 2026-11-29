@@ -1,7 +1,7 @@
 # 3D-DSS demo data — the Innertkirchen–Mettlen example
 
 The example project for the [3D Decision Support System](https://github.com/jschito/3D-DSS):
-a 901 km² study area in the Bernese Oberland, the seven open datasets that make up its
+a 901 km² study area in the Bernese Oberland, the open datasets that make up its
 decision model, and the coarse elevation model it is rasterized onto.
 
 **This repository holds data, not code.** It exists so the 3D-DSS core does not have to.
@@ -16,7 +16,7 @@ Three reasons, in the order they matter:
    inventories is a property of the example, not of the system.
 2. **Lifecycle.** The demo can be re-cut, corrected and re-versioned without touching a line
    of the software, and the software can be released without re-releasing the data.
-3. **Size.** Today the payload is 18 MB. It is intended to grow — a full-resolution
+3. **Size.** Today the payload is 24 MB (v1.2.0). It is intended to grow — a full-resolution
    swissALTI3D tile and TLM extracts are the obvious next additions — and none of that
    belongs in the history of a source repository.
 
@@ -24,10 +24,11 @@ Three reasons, in the order they matter:
 
 ```
 payload/
-  data_0_tables/       FC.csv, ATTR.csv, MG.csv — the control tables the seeder reads
+  data_0_tables/       FC.csv, ATTR.csv, MG.csv, PROVENANCE.csv, DEFAULT_PRESETS.json — the
+                       control tables and default presets the seeder reads
   data_1_study_area/   study area, start/end points, substations, localities, and a
                        20 m swissALTI3D crop covering the area
-  data_2_data/         the seven source datasets the decision model is built from
+  data_2_data/         the source datasets the decision model is built from (16 since v1.2.0)
 ```
 
 That layout is not arbitrary: it is exactly what `seed_example_project.py` expects to find,
@@ -48,8 +49,8 @@ licence, and they travel with the data, which is a large part of why this reposi
 
 The distinction is not pedantry: **the geodata is not ours to licence.** It is Swiss open
 government data redistributed here, and the rights belong to swisstopo, BAFU/FOEN, BAK/FOC,
-BABS/FOCP and — for the building zones added in v1.1.0 — ARE and the cantonal spatial-planning
-offices. All of it permits commercial use and none of it is copyleft, but several datasets
+BABS/FOCP, ASTRA/FEDRO, the Federal Statistical Office and — for the building zones added in
+v1.1.0 — ARE and the cantonal spatial-planning offices. All of it permits commercial use and none of it is copyleft, but several datasets
 require the source to be cited — an obligation the publishing office imposes and that nobody in
 this repository can waive on your behalf.
 

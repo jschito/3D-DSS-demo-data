@@ -8,3 +8,10 @@ ID,MERGE_GROUP,MAIN_OBJECTIVE,TARGET_CAT,BUF_MIN,BUF_TYPICAL,BUF_MAX,SHAPE_CHOIC
 14,KGS_Objects,obj_protect_living_space,Spatial_Planning,150,250,500,lin,lin,lin,TRUE,TRUE,vector_data,FALSE,FALSE,1,1,NEUTRAL,FALSE
 32,Residential_Work_Mixed_Zones,obj_protect_living_space,Spatial_Planning,100,150,200,lin,lin,lin,TRUE,TRUE,vector_data,FALSE,FALSE,1,1,NEUTRAL,FALSE
 33,Centre_Public_Use_Zones,obj_protect_living_space,Spatial_Planning,100,250,1000,lin,lin,lin,TRUE,TRUE,vector_data,FALSE,FALSE,1,1,TRUE,FALSE
+7,Freizeit_Tourismus_Erholungszonen,obj_protect_living_space,Spatial_Planning,100,250,500,lin,lin,lin,TRUE,TRUE,vector_data,FALSE,FALSE,1,1,NEUTRAL,FALSE
+11,Historische_Areale,obj_protect_landscape,Spatial_Planning,50,100,200,lin,lin,lin,TRUE,TRUE,vector_data,FALSE,FALSE,1,1,NEUTRAL,FALSE
+41,Gebaeude_OMEN,obj_protect_living_space,Spatial_Planning,0,50,100,lin,lin,lin,TRUE,FALSE,vector_data,FALSE,FALSE,1,1,FALSE,FALSE
+42,Biosphaerenreservate,obj_protect_environment,Environmental_Protection,50,200,500,lin,lin,lin,TRUE,TRUE,vector_data,FALSE,FALSE,1,1,NEUTRAL,FALSE
+43,Moorlandschaften,obj_protect_landscape,Environmental_Protection,50,200,500,lin,lin,lin,TRUE,FALSE,vector_data,FALSE,FALSE,1,1,FALSE,FALSE
+44,Moorbiotope_national,obj_protect_environment,Environmental_Protection,50,200,500,lin,lin,lin,TRUE,FALSE,vector_data,Moore,1,1,1,FALSE,FALSE
+45,Lakes,obj_ensure_implementability,Technical_Implementability,50,100,200,lin,lin,lin,TRUE,FALSE,vector_data,Gewaesser,1,1,1,FALSE,FALSE

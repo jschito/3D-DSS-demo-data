@@ -1,8 +1,15 @@
 ID,FC_NAME,CAT_NAME,DESCRIPTION,FEATURE_TYPE,ORTHOGONAL,STREET_NETWORK
 3,ISOS_Objekte_160815,Spatial_Planning,ISOS inventory,Point,FALSE,FALSE
-97,Park,Environmental_Protection,National parks and parks of national importance,Polygon,FALSE,FALSE
-171,aqua,Technical_Implementability,REN habitat rivers/lakes,Polygon,FALSE,FALSE
-200,biores,Environmental_Protection,Biosphere reserves,Polygon,FALSE,FALSE
+97,Park,Environmental_Protection,Parks of national importance - in the study area the UNESCO Biosphere Entlebuch (BAFU),Polygon,FALSE,FALSE
 201,XYKGS_Objekte_merged_160815,Spatial_Planning,KGS cultural property objects,Point,FALSE,FALSE
 203,Earthquake_Zones,Technical_Implementability,SIA 261 seismic hazard zones (BAFU),Polygon,FALSE,FALSE
 204,Building_Zones,Spatial_Planning,Harmonised building zones (ARE 2022),Polygon,FALSE,FALSE
+212,TLM_Areale,Spatial_Planning,swissTLM3D leisure areas and selected land-use areas (swisstopo 2026-02),Polygon,FALSE,FALSE
+213,IVS_Linienobjekte,Spatial_Planning,IVS historic traffic routes - national and regional/local (ASTRA),LineString,FALSE,FALSE
+214,Gebaeude_OMEN,Spatial_Planning,Inhabited buildings - NISV places of sensitive use (GWR public data + swissTLM3D 2026-02 footprints),Polygon,FALSE,FALSE
+215,BLN,Environmental_Protection,BLN - Federal Inventory of Landscapes and Natural Monuments of National Importance (BAFU),Polygon,FALSE,FALSE
+216,Moorlandschaften,Environmental_Protection,Mire landscapes of particular beauty and national importance (BAFU),Polygon,FALSE,FALSE
+217,Hochmoore,Environmental_Protection,Raised and transition bogs of national importance (BAFU),Polygon,FALSE,FALSE
+218,Flachmoore,Environmental_Protection,Fens of national importance (BAFU),Polygon,FALSE,FALSE
+219,swissTLM3D_lakes,Technical_Implementability,Lakes - swissTLM3D land cover OBJEKTART 10 standing water (swisstopo 2018),Polygon,FALSE,FALSE
+220,swissTLM3D_rivers,Technical_Implementability,River surfaces - swissTLM3D land cover OBJEKTART 5 flowing water (swisstopo 2018),Polygon,FALSE,FALSE

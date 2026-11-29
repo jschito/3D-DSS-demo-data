@@ -40,9 +40,16 @@ compatible with the Swiss legal basis (GeoIG / GeoIV).
 |---|---|---|---|
 | `ISOS_Objekte_160815.json` | ISOS — Federal Inventory of Swiss Heritage Sites of national importance | Federal Office of Culture (BAK/FOC) | `terms_by` — **cite the source** |
 | `XYKGS_Objekte_merged_160815.json` | KGS / PBC — cultural-property-protection inventory, objects of national importance | Federal Office for Civil Protection (BABS/FOCP) | `terms_open` |
-| `Park.json` | Swiss National Park & parks of national importance | Federal Office for the Environment (BAFU/FOEN) | `terms_by` — **cite the source** |
-| `biores.json` | Biosphere reserves | BAFU/FOEN | `terms_by` — **cite the source** ⚠ see note |
-| `aqua.json` | REN — national ecological network, rivers & lakes habitat | BAFU/FOEN | `terms_open` |
+| `Park.json` | Parks of national importance — in the study area the UNESCO Biosphere Entlebuch, the example's *UNESCO Biosphere Reserve* | Federal Office for the Environment (BAFU/FOEN) | `terms_by` — **cite the source** |
+| `BLN.json` | Federal Inventory of Landscapes and Natural Monuments of National Importance (2017 revision) | BAFU/FOEN | `terms_by` — **cite the source** |
+| `Moorlandschaften.json` | Mire landscapes of particular beauty and national importance (version 2017-11-01) | BAFU/FOEN | `terms_by` — **cite the source** |
+| `Hochmoore.json` | Raised and transition bogs of national importance (version 2017-11-01) | BAFU/FOEN | `terms_by` — **cite the source** |
+| `Flachmoore.json` | Fens of national importance (version 2017-11-01) | BAFU/FOEN | `terms_by` — **cite the source** |
+| `swissTLM3D_lakes.json` | Lakes: standing water of the swissTLM3D land cover (OBJEKTART 10), 2018 | Federal Office of Topography (swisstopo) | `terms_by` — **cite the source** |
+| `swissTLM3D_rivers.json` | River surfaces: flowing water of the swissTLM3D land cover (OBJEKTART 5), 2018 | swisstopo | `terms_by` — **cite the source** |
+| `TLM_Areale.json` | Leisure areas and selected land-use areas of swissTLM3D, release 2026-02 | swisstopo | `terms_by` — **cite the source** |
+| `IVS_Linienobjekte.json` | Historic traffic routes, national and regional/local inventory | Federal Roads Office (ASTRA/FEDRO) | `terms_open` |
+| `Gebaeude_OMEN.json` | Inhabited buildings: swissTLM3D 2026-02 footprints holding a building of the Federal Register of Buildings and Dwellings (GWR) with a residential use or workplaces, and GWR buildings without a footprint | Federal Statistical Office (BFS/FSO) and swisstopo | GWR: *"Freie Nutzung. Quellenangabe ist Pflicht"* (open use, commercial included, **cite the source**); swisstopo `terms_by` |
 | `Earthquake_Zones.gpkg` | Seismic zones per building standard SIA 261 | BAFU/FOEN (with SED) | `terms_open` |
 | `Building_Zones.json` | Building zones Switzerland (harmonised) — *Bauzonen Schweiz (harmonisiert)*, data status 1 January 2022 | Federal Office for Spatial Development (ARE), compiled from the cantonal spatial-planning offices | `terms_by` — **cite the source** ⚠ see its section |
 
@@ -54,11 +61,16 @@ ISOS carries an additional statement from its publisher: all ISOS data (maps, te
 the intellectual property of the Confederation, **© BAK, Bern**. That is an attribution
 requirement, consistent with `terms_by`, not a restriction on redistribution.
 
-⚠ **One entry to confirm before a formal release:** `biores`. Swiss biosphere reserves are
-administered as a category of *parks of national importance*, so it is recorded here under that
-inventory's `terms_by`. Confirm with BAFU whether it was extracted from that inventory or from a
-separate one. Either way it is `terms_open` or `terms_by`, so the copyleft answer is unaffected —
-those differ only in whether citation is required, and this file provides it in both cases.
+**Since payload v1.2.0 (2026-11-29)** `biores.json` and `aqua.json` are no longer shipped:
+`biores` held the same area as `Park` (the UNESCO Biosphere Entlebuch), and `aqua` — the REN
+habitat of rivers and lakes together — is replaced by the swissTLM3D lakes and rivers apart. The
+BAFU inventories and the swissTLM3D waters are the versions the original research project used;
+the current federal releases are newer and under the same terms. The terms of the new datasets were
+read 2026-11-28/29: the data.geo.admin.ch collections of the BAFU inventories link to `terms_by`;
+swissTLM3D is `terms_by`; the IVS is `terms_open` on opendata.swiss (its download still carries an
+older general federal disclaimer — the publisher's opendata.swiss terms are the later statement);
+the GWR download's `license.pdf` says "Freie Nutzung. Quellenangabe ist Pflicht". The 3D-DSS
+repository's `ATTRIBUTIONS.md` and its `scripts/build_example_*.py` say how each file was cut.
 
 ## Building zones (`payload/data_2_data/Building_Zones.json`)
 
@@ -140,8 +152,10 @@ distributed via [OpenTopography](https://opentopography.org/), and require a fre
 ## Control tables (`payload/data_0_tables/`)
 
 `FC.csv`, `ATTR.csv` and `MG.csv` describe how the datasets above map onto criteria, categories
-and objectives. They are **the example's decision model**, authored for the Innertkirchen–Mettlen
-case study rather than obtained from a provider, and carry no third-party terms.
+and objectives, and `DEFAULT_PRESETS.json` (since v1.2.0) holds the example's default resistances,
+weights and objective weights per technology. They are **the example's decision model**, authored
+for the Innertkirchen–Mettlen case study rather than obtained from a provider, and carry no
+third-party terms.
 
 `PROVENANCE.csv` records, per dataset, the provider, the terms, the required credit line and
 whether the dataset may be passed on, in the form the 3D-DSS stores them. It restates this file

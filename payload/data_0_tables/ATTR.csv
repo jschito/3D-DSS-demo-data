@@ -1,9 +1,7 @@
 ID,FC_NAME,MAIN_ATTR,OBJ_CODE,OBJ_NAME,MERGE_GROUP,CONSIDER_FOR_OVERHEAD,CONSIDER_FOR_UNDERGROUND,CONSTRAINT_OVERHEAD,CONSTRAINT_UNDERGROUND,MIN_BUFFER_OVERHEAD,MIN_BUFFER_UNDERGROUND,RASTER_VALUE_GREATER_THAN,RASTER_VALUE_SMALLER_THAN
-62,aqua,FALSE,FALSE,FALSE,Rivers,TRUE,TRUE,TRUE,TRUE,10,10,FALSE,FALSE
 97,ISOS_Objekte_160815,Importance,low,low protection worthiness,Urban_Areas,TRUE,TRUE,TRUE,TRUE,100,20,FALSE,FALSE
 96,ISOS_Objekte_160815,Importance,high,high protection worthiness,Urban_Areas,TRUE,TRUE,TRUE,TRUE,200,20,FALSE,FALSE
-260,Park,FALSE,FALSE,FALSE,National_Parks,TRUE,TRUE,FALSE,FALSE,10,10,FALSE,FALSE
-200,biores,FALSE,FALSE,FALSE,BLN,TRUE,TRUE,FALSE,FALSE,10,10,FALSE,FALSE
+260,Park,FALSE,FALSE,FALSE,Biosphaerenreservate,TRUE,TRUE,FALSE,FALSE,10,10,FALSE,FALSE
 201,XYKGS_Objekte_merged_160815,FALSE,FALSE,FALSE,KGS_Objects,TRUE,TRUE,TRUE,TRUE,50,20,FALSE,FALSE
 203,Earthquake_Zones,ZONE,Z2,elevated seismic hazard (zone Z2),Earthquakes,TRUE,TRUE,FALSE,FALSE,10,10,FALSE,FALSE
 204,Building_Zones,CH_CODE_HN,11,Residential zones,Residential_Work_Mixed_Zones,TRUE,TRUE,TRUE,TRUE,100,20,FALSE,FALSE
@@ -14,3 +12,29 @@ ID,FC_NAME,MAIN_ATTR,OBJ_CODE,OBJ_NAME,MERGE_GROUP,CONSIDER_FOR_OVERHEAD,CONSIDE
 209,Building_Zones,CH_CODE_HN,14,Centre zones,Centre_Public_Use_Zones,TRUE,TRUE,TRUE,TRUE,100,20,FALSE,FALSE
 210,Building_Zones,CH_CODE_HN,15,Zones for public use,Centre_Public_Use_Zones,TRUE,TRUE,TRUE,TRUE,100,20,FALSE,FALSE
 211,Building_Zones,CH_CODE_HN,18,Transport zones within building zones,Oeffentliche_Verkehrszonen,TRUE,TRUE,FALSE,FALSE,100,20,FALSE,FALSE
+212,Building_Zones,CH_CODE_HN,17,Tourism and leisure zones,Freizeit_Tourismus_Erholungszonen,TRUE,TRUE,FALSE,FALSE,10,10,FALSE,FALSE
+213,TLM_Areale,OBJEKTART,Campingplatzareal,Campingplatzareal,Freizeit_Tourismus_Erholungszonen,TRUE,TRUE,TRUE,FALSE,100,20,FALSE,FALSE
+214,TLM_Areale,OBJEKTART,Freizeitanlagenareal,Freizeitanlagenareal,Freizeit_Tourismus_Erholungszonen,TRUE,TRUE,TRUE,FALSE,100,20,FALSE,FALSE
+215,TLM_Areale,OBJEKTART,Golfplatzareal,Golfplatzareal,Freizeit_Tourismus_Erholungszonen,TRUE,TRUE,TRUE,FALSE,100,20,FALSE,FALSE
+216,TLM_Areale,OBJEKTART,Schwimmbadareal,Schwimmbadareal,Freizeit_Tourismus_Erholungszonen,TRUE,TRUE,TRUE,FALSE,100,20,FALSE,FALSE
+217,TLM_Areale,OBJEKTART,Sportplatzareal,Sportplatzareal,Freizeit_Tourismus_Erholungszonen,TRUE,TRUE,TRUE,FALSE,100,20,FALSE,FALSE
+218,TLM_Areale,OBJEKTART,Standplatzareal,Standplatzareal,Freizeit_Tourismus_Erholungszonen,TRUE,TRUE,TRUE,FALSE,100,20,FALSE,FALSE
+219,TLM_Areale,OBJEKTART,Zooareal,Zooareal,Freizeit_Tourismus_Erholungszonen,TRUE,TRUE,TRUE,FALSE,100,20,FALSE,FALSE
+220,TLM_Areale,OBJEKTART,Messeareal,Messeareal,Freizeit_Tourismus_Erholungszonen,TRUE,TRUE,TRUE,FALSE,100,20,FALSE,FALSE
+221,TLM_Areale,OBJEKTART,Schrebergartenareal,Schrebergartenareal,Freizeit_Tourismus_Erholungszonen,TRUE,TRUE,TRUE,FALSE,100,20,FALSE,FALSE
+222,TLM_Areale,OBJEKTART,Oeffentliches Parkareal,Oeffentliches Parkareal,Freizeit_Tourismus_Erholungszonen,TRUE,TRUE,TRUE,FALSE,100,20,FALSE,FALSE
+223,TLM_Areale,OBJEKTART,Historisches Areal,Historisches Areal,Historische_Areale,TRUE,TRUE,FALSE,TRUE,200,100,FALSE,FALSE
+224,TLM_Areale,OBJEKTART,Klosterareal,Klosterareal,Historische_Areale,TRUE,TRUE,FALSE,TRUE,200,100,FALSE,FALSE
+225,IVS_Linienobjekte,SIGNATUR,102,local importance - historic course with substance,Historische_Areale,TRUE,TRUE,FALSE,TRUE,10,20,FALSE,FALSE
+226,IVS_Linienobjekte,SIGNATUR,103,local importance - historic course with much substance,Historische_Areale,TRUE,TRUE,FALSE,TRUE,10,20,FALSE,FALSE
+227,IVS_Linienobjekte,SIGNATUR,202,regional importance - historic course with substance,Historische_Areale,TRUE,TRUE,FALSE,TRUE,10,20,FALSE,FALSE
+228,IVS_Linienobjekte,SIGNATUR,203,regional importance - historic course with much substance,Historische_Areale,TRUE,TRUE,FALSE,TRUE,10,20,FALSE,FALSE
+229,IVS_Linienobjekte,SIGNATUR,302,national importance - historic course with substance,Historische_Areale,TRUE,TRUE,FALSE,TRUE,10,20,FALSE,FALSE
+230,IVS_Linienobjekte,SIGNATUR,303,national importance - historic course with much substance,Historische_Areale,TRUE,TRUE,FALSE,TRUE,10,20,FALSE,FALSE
+231,Gebaeude_OMEN,FALSE,FALSE,FALSE,Gebaeude_OMEN,TRUE,TRUE,TRUE,TRUE,80,10,FALSE,FALSE
+232,BLN,FALSE,FALSE,FALSE,BLN,TRUE,TRUE,FALSE,FALSE,10,10,FALSE,FALSE
+233,Moorlandschaften,FALSE,FALSE,FALSE,Moorlandschaften,TRUE,TRUE,TRUE,TRUE,10,10,FALSE,FALSE
+234,Hochmoore,FALSE,FALSE,FALSE,Moorbiotope_national,TRUE,TRUE,TRUE,TRUE,10,10,FALSE,FALSE
+235,Flachmoore,FALSE,FALSE,FALSE,Moorbiotope_national,TRUE,TRUE,TRUE,TRUE,10,10,FALSE,FALSE
+236,swissTLM3D_lakes,FALSE,FALSE,FALSE,Lakes,TRUE,TRUE,TRUE,TRUE,10,10,FALSE,FALSE
+237,swissTLM3D_rivers,FALSE,FALSE,FALSE,Rivers,TRUE,TRUE,FALSE,FALSE,10,10,FALSE,FALSE

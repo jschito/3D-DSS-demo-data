@@ -1,0 +1,198 @@
+{
+  "format": "3ddss-example-presets/1",
+  "comment": "The example project's default resistance presets, one per technology, pinned by seed_example_project.py. Resistance 0-5 or -128 (forbidden), weight 1-3, distance = the criterion's surplus buffer in metres, objective weights 0-1 (they score, they do not steer). Weights are normalised within a category and the three categories weigh the same (the panel has no category weights), so a criterion's share is its resistance x weight over its category's sum, times one third; a category whose criteria are all at 0 drops out. Inhabited buildings are a hard no-go for both technologies (taxonomy), so the run forbids them whatever is set here; the NISV distance itself is the layer's initial buffer, 80 m overhead and 10 m earth cable (ATTR.csv). Criteria without data in the example (visibility, prominence, valleyness until computed, rockfall, existing lines) are left out; the demo utility line (Underground_Utilities) is off.",
+  "overhead": {
+    "name": "Example default - overhead line (NISV 80 m)",
+    "description": "Inhabited buildings forbidden within 80 m (NISV); mires and mire landscapes forbidden (Federal Constitution, Art. 78 para. 5); lakes forbidden. Building zones at full resistance and weight, as undeveloped building land where dwellings are allowed counts as a place of sensitive use too. BLN at the highest resistance, the UNESCO biosphere reserve one level below. Rivers (spanned) and earthquake zones off, so the technical category does not steer an overhead line.",
+    "values": {
+      "criteria": {
+        "Gebaeude_OMEN": {
+          "resistance": -128,
+          "weight": 1,
+          "distance": 0
+        },
+        "Residential_Work_Mixed_Zones": {
+          "resistance": 5,
+          "weight": 3,
+          "distance": 200
+        },
+        "Centre_Public_Use_Zones": {
+          "resistance": 5,
+          "weight": 3,
+          "distance": 250
+        },
+        "Freizeit_Tourismus_Erholungszonen": {
+          "resistance": 4,
+          "weight": 2,
+          "distance": 250
+        },
+        "Urban_Areas": {
+          "resistance": 4,
+          "weight": 2,
+          "distance": 250
+        },
+        "KGS_Objects": {
+          "resistance": 3,
+          "weight": 1,
+          "distance": 150
+        },
+        "Historische_Areale": {
+          "resistance": 3,
+          "weight": 1,
+          "distance": 100
+        },
+        "Oeffentliche_Verkehrszonen": {
+          "resistance": 2,
+          "weight": 1,
+          "distance": 150
+        },
+        "Underground_Utilities": {
+          "resistance": 0,
+          "weight": 1,
+          "distance": 250
+        },
+        "BLN": {
+          "resistance": 5,
+          "weight": 2,
+          "distance": 200
+        },
+        "Rivers": {
+          "resistance": 0,
+          "weight": 1,
+          "distance": 50
+        },
+        "Earthquakes": {
+          "resistance": 0,
+          "weight": 1,
+          "distance": 100
+        },
+        "Biosphaerenreservate": {
+          "resistance": 4,
+          "weight": 2,
+          "distance": 200
+        },
+        "Moorlandschaften": {
+          "resistance": -128,
+          "weight": 1,
+          "distance": 50
+        },
+        "Moorbiotope_national": {
+          "resistance": -128,
+          "weight": 1,
+          "distance": 50
+        },
+        "Lakes": {
+          "resistance": -128,
+          "weight": 1,
+          "distance": 50
+        }
+      },
+      "objective_weights": {
+        "obj_protect_living_space": 1.0,
+        "obj_protect_landscape": 0.75,
+        "obj_protect_environment": 0.6,
+        "obj_decrease_path_length": 0.5,
+        "obj_increase_bundling": 0.4,
+        "obj_ensure_implementability": 0.4,
+        "obj_decrease_risks": 0.3
+      }
+    }
+  },
+  "earth_cable": {
+    "name": "Example default - earth cable (NISV 10 m)",
+    "description": "Inhabited buildings forbidden within 10 m (NISV); mires and mire landscapes forbidden (Federal Constitution, Art. 78 para. 5); lakes forbidden. River surfaces to cross (the technical category), historic routes and cultural property before the zones, which a cable passes without being seen; BLN one level above the biosphere reserve; earthquake zones off.",
+    "values": {
+      "criteria": {
+        "Gebaeude_OMEN": {
+          "resistance": -128,
+          "weight": 1,
+          "distance": 0
+        },
+        "Residential_Work_Mixed_Zones": {
+          "resistance": 3,
+          "weight": 2,
+          "distance": 100
+        },
+        "Centre_Public_Use_Zones": {
+          "resistance": 3,
+          "weight": 2,
+          "distance": 100
+        },
+        "Freizeit_Tourismus_Erholungszonen": {
+          "resistance": 2,
+          "weight": 1,
+          "distance": 100
+        },
+        "Urban_Areas": {
+          "resistance": 2,
+          "weight": 1,
+          "distance": 150
+        },
+        "KGS_Objects": {
+          "resistance": 3,
+          "weight": 1,
+          "distance": 150
+        },
+        "Historische_Areale": {
+          "resistance": 3,
+          "weight": 2,
+          "distance": 50
+        },
+        "Oeffentliche_Verkehrszonen": {
+          "resistance": 2,
+          "weight": 1,
+          "distance": 150
+        },
+        "Underground_Utilities": {
+          "resistance": 0,
+          "weight": 1,
+          "distance": 250
+        },
+        "BLN": {
+          "resistance": 3,
+          "weight": 1,
+          "distance": 50
+        },
+        "Rivers": {
+          "resistance": 4,
+          "weight": 1,
+          "distance": 100
+        },
+        "Earthquakes": {
+          "resistance": 0,
+          "weight": 1,
+          "distance": 100
+        },
+        "Biosphaerenreservate": {
+          "resistance": 2,
+          "weight": 1,
+          "distance": 50
+        },
+        "Moorlandschaften": {
+          "resistance": -128,
+          "weight": 1,
+          "distance": 50
+        },
+        "Moorbiotope_national": {
+          "resistance": -128,
+          "weight": 1,
+          "distance": 50
+        },
+        "Lakes": {
+          "resistance": -128,
+          "weight": 1,
+          "distance": 50
+        }
+      },
+      "objective_weights": {
+        "obj_protect_living_space": 0.8,
+        "obj_ensure_implementability": 0.75,
+        "obj_protect_environment": 0.6,
+        "obj_decrease_path_length": 0.6,
+        "obj_protect_landscape": 0.4,
+        "obj_increase_bundling": 0.4,
+        "obj_decrease_risks": 0.3
+      }
+    }
+  }
+}
