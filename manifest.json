@@ -1,18 +1,18 @@
 {
   "name": "3d-dss-demo",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Innertkirchen-Mettlen example project for the 3D-DSS",
   "layout": "EXAMPLE_DATA_DIR",
   "tarball": {
-    "file": "3d-dss-demo-1.2.0.tar.gz",
-    "bytes": 6294566,
-    "sha256": "233a94908acd5e70dd3d03bf743d8a3f56713f44621ec314a96e684029f4bb19"
+    "file": "3d-dss-demo-1.3.0.tar.gz",
+    "bytes": 6296362,
+    "sha256": "daf3d36fab25d020a12d40ec37f8056a33442862b2d904c113bc3623a94c5c5f"
   },
   "files": [
     { "path": "data_0_tables/ATTR.csv", "bytes": 4912, "sha256": "21d19a07c4cd9f2c9e33ae9a1b63bf0860dd1511b19fe6636d8d73e7933dba36" },
-    { "path": "data_0_tables/DEFAULT_PRESETS.json", "bytes": 6509, "sha256": "b4629a175985f8c5be22fd978119bc2f13ede239caa1aac0955fef86382637b0" },
+    { "path": "data_0_tables/DEFAULT_PRESETS.json", "bytes": 7632, "sha256": "4630681aada223432b07faae1e42c6b3083bcadd6a5de1944ffd1308958e06a0" },
     { "path": "data_0_tables/FC.csv", "bytes": 1768, "sha256": "521477b66a94e051ce306e60666984b963f8bd3f360c3e9aca9d6ad62510bbe4" },
-    { "path": "data_0_tables/MG.csv", "bytes": 2526, "sha256": "66239db06f8dff4c8d35704fd9078ee7c2d38dd78c59293b62002e05f4d1696c" },
+    { "path": "data_0_tables/MG.csv", "bytes": 2594, "sha256": "bff00d562ae5b30ee07182f9e712df3414d977fe181a45b923ac828dfafdc8e9" },
     { "path": "data_0_tables/PROVENANCE.csv", "bytes": 4236, "sha256": "7b61d7c122fbbd48deb041124b10d9aec2612c25dc2c6466f0bd0b0bbaf2005e" },
     { "path": "data_1_study_area/digital_elevation_model/swissALTI3D_20m.tif", "bytes": 2873035, "sha256": "1c0066d9a896ad46552c327b62bec7f55e3540cddfaf87a7ef038e668fd0245d" },
     { "path": "data_1_study_area/localities.json", "bytes": 1874, "sha256": "5c1e54bcda110efc388c5f50f2de4fd211eb5347e1df605e6e636ad15aad7d83" },
