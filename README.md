@@ -54,6 +54,37 @@ v1.1.0 — ARE and the cantonal spatial-planning offices. All of it permits comm
 require the source to be cited — an obligation the publishing office imposes and that nobody in
 this repository can waive on your behalf.
 
+## The 3D DSS logos: how to use them
+
+The 3D DSS has two logos. Use the one that fits what you are referring to.
+
+| | The 3D DSS **application** | The 3D DSS **research project** |
+| --- | --- | --- |
+| Logo | Three map layers | A sun with three arrows |
+| Stands for | The software: the program, its packages, its code repositories, its manual, its website [3d-dss.com](https://3d-dss.com), an installation, a screenshot of it | The research project at ETH Zurich from which the software comes: the method, the studies, the publications, the talks, the website [3ddss.ethz.ch](https://3ddss.ethz.ch) |
+| Files | In the 3D DSS code repository, folder `frontend/public/pics/branding/` | In the 3D DSS code repository, folder `frontend/public/pics/branding/project/` |
+
+**Rules**
+
+1. **Use the logos unchanged.** You may scale them and convert them to another file format. Do not
+   recolour, redraw, crop or stretch them, and do not combine them with another logo.
+2. **Give credit:** "3D DSS logo © Joram Schito, CC BY-ND 4.0". The logos are licensed under
+   [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/), not under the licence of the code.
+3. **Where both appear together**, the application carries its own logo and names the project with
+   the project's logo, for example: "The 3D DSS application is based on the 3D DSS research project at
+   ETH Zurich."
+4. **A package of the 3D DSS carries no copy of the logos** and does not use them as its own icon.
+   The application shows its logo; a package names the 3D DSS in words.
+5. **No endorsement.** Do not use the name or the logos in a way that suggests the project endorses
+   or is responsible for your product, service or installation. A changed version of the software
+   uses its own name and logo, through the branding directory of the installation.
+6. **The logos of ETH Zurich and its institutes** (IKG, PLUS) are not covered by this licence. Only
+   ETH Zurich uses them.
+
+The full licence and brand notice is `NOTICE.md` in the logo folder of the code repository.
+
+This repository holds the data of the example project and carries no copy of the logos.
+
 ## Using it
 
 ### From the 3D-DSS installer
